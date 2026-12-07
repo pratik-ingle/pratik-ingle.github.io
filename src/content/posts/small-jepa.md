@@ -57,9 +57,9 @@ I do not read a trend into the right-hand panel. The smallest model has the high
 
 **Figure 3. Grid9 planning success by level.** Success in % of the 50 test tasks of each level, scored with CleanJepa's evaluation. Small JEPA: mean over three training seeds; the whisker is one standard deviation each way. Every other row: the number CleanJepa publishes as of 2026-12-06, one training seed each. The chart at the top of this post is the mean of the six levels.
 
-[![Grid9 planning success by level as columns: Small JEPA (mean of 3 seeds, with whiskers) beside LeWM, LpWM and DINO-WM as published by CleanJepa, and random moves](/media/small-jepa-grid9-columns.png)](/media/small-jepa-grid9-columns.png)
+[![Grid9 planning success by level as columns: Small JEPA (mean of 3 seeds, with whiskers) beside the eight rows CleanJepa publishes, and random moves](/media/small-jepa-grid9-columns.png)](/media/small-jepa-grid9-columns.png)
 
-**Figure 4. The same results as columns, beside the three models of CleanJepa's first results figure.** LeWM, LpWM and DINO-WM, one training seed each as CleanJepa publishes them, and random moves. Small JEPA: mean over three training seeds, with a whisker of one standard deviation each way.
+**Figure 4. The same results as columns, beside every model CleanJepa publishes.** One training seed each, as CleanJepa publishes them, and random moves. The two INTACT columns share a colour; the hatched one plans with its direct planner. Small JEPA: mean over three training seeds, with a whisker of one standard deviation each way.
 
 Averaged over the six levels, Small JEPA plans **74.4 ± 3.1%** of the test tasks. That is the mean and the standard deviation over three training seeds, which score 77.0, 75.3 and 71.0. The six-level means of the published rows run from 40.3 (SADL) to 66.0 (DINO-WM).
 
