@@ -1,5 +1,5 @@
 ---
-title: "Small JEPA: A 4M-Parameter World Model on Grid9"
+title: "Small JEPA: A 4M-Parameter World Model"
 excerpt: "I trained a four-layer CNN and an MLP, 4.0M parameters in all, as a world model on the six levels of Grid9. This is what it scores, how its size compares with the models Grid9 ships with, which settings move the number, and what I would not conclude from it."
 date: 2026-12-07
 topic: "Machine learning"
@@ -172,7 +172,7 @@ If you find this useful, please cite it as:
 
 ```bibtex
 @misc{ingle2026smalljepa,
-  title  = {{Small JEPA: A 4M-Parameter World Model on Grid9}},
+  title  = {{Small JEPA: A 4M-Parameter World Model}},
   author = {Ingle, Pratik},
   year   = {2026},
   url    = {https://pratik-ingle.github.io/writing/small-jepa/},
