@@ -104,6 +104,16 @@ Success in %, mean ± standard deviation over three seeds; the best of each row 
 | L5 wind | 68.7 ± 6.1 | 71.3 ± 4.2 | **75.3 ± 6.4** | <u>72.0 ± 2.0</u> |
 | **Six-level mean** | 69.3 ± 3.2 | <u>73.2 ± 0.8</u> | 67.3 ± 1.5 | **74.2 ± 2.0** |
 
+The same runs as columns, one figure for each weight, beside every model CleanJepa publishes:
+
+[![Grid9 planning success by level with SIGReg weight 0.025: Small JEPA at 10 and 30 epochs beside the eight rows CleanJepa publishes, and random moves](/media/small-jepa-weight-0025.png)](/media/small-jepa-weight-0025.png)
+
+**Figure 7. SIGReg weight 0.025, the default.** Small JEPA at 10 epochs (light blue) and 30 epochs (blue), mean over three training seeds with a whisker of one standard deviation, trained and evaluated on an RTX 4070 SUPER. The other columns are CleanJepa's published numbers, one seed each.
+
+[![Grid9 planning success by level with SIGReg weight 0.00791: Small JEPA at 10 and 30 epochs beside the eight rows CleanJepa publishes, and random moves](/media/small-jepa-weight-00791.png)](/media/small-jepa-weight-00791.png)
+
+**Figure 8. SIGReg weight 0.00791.** The same, with the smaller weight.
+
 Training longer helps, and nearly all of the help is on one level. With the default weight, going from 10 to 30 epochs lifts the six-level mean from 69.3 to 73.2. L3 push goes from 64.7 to 88.7. The other five levels move by less than 7 points, and L0 goes down.
 
 Between the two weights I see no winner. At 30 epochs the smaller weight is 1.0 point ahead on the six-level mean (74.2 against 73.2), which is three of the 300 test tasks. At 10 epochs it is 2.0 points behind. The levels trade places: at 30 epochs the smaller weight is ahead on L0 and L3, and the default is ahead on L1 and L4.
