@@ -57,6 +57,10 @@ I do not read a trend into the right-hand panel. The smallest model has the high
 
 **Figure 3. Grid9 planning success by level.** Success in % of the 50 test tasks of each level, scored with CleanJepa's evaluation. Small JEPA: mean over three training seeds; the whisker is one standard deviation each way. Every other row: the number CleanJepa publishes as of 2026-12-06, one training seed each. The chart at the top of this post is the mean of the six levels.
 
+[![Grid9 planning success by level as columns: Small JEPA (mean of 3 seeds, with whiskers) beside LeWM, LpWM and DINO-WM as published by CleanJepa, and random moves](/media/small-jepa-grid9-columns.png)](/media/small-jepa-grid9-columns.png)
+
+**Figure 4. The same results as columns, beside the three models of CleanJepa's first results figure.** LeWM, LpWM and DINO-WM, one training seed each as CleanJepa publishes them, and random moves. Small JEPA: mean over three training seeds, with a whisker of one standard deviation each way.
+
 Averaged over the six levels, Small JEPA plans **74.4 ± 3.1%** of the test tasks. That is the mean and the standard deviation over three training seeds, which score 77.0, 75.3 and 71.0. The six-level means of the published rows run from 40.3 (SADL) to 66.0 (DINO-WM).
 
 Level by level it looks like this:
@@ -70,7 +74,7 @@ Here is what that looks like, move by move:
 
 [![Video: Small JEPA planning on the first 4 of the 50 test tasks of each of the six Grid9 levels, move by move; a green frame marks a task once its goal is reached](/media/small-jepa-video-overview.gif)](/media/small-jepa-video-overview.mp4)
 
-**Figure 4. Small JEPA planning on each level.** The first 4 of the 50 test tasks of each level, in order, with the weights of training seed 1. Each panel is the 72 × 72 frame the model sees, with the goal cell outlined and a faint trail of where the agent (on L3, the block) has been; the frame turns green once the goal is reached. This is CleanJepa's evaluation replayed on the GPU the results were made on, and every task ends as it does in the result files. Videos of the first 8 tasks of each level: [L0](/media/small-jepa-video-l0.mp4), [L1](/media/small-jepa-video-l1.mp4), [L2](/media/small-jepa-video-l2.mp4), [L3](/media/small-jepa-video-l3.mp4), [L4](/media/small-jepa-video-l4.mp4), [L5](/media/small-jepa-video-l5.mp4).
+**Figure 5. Small JEPA planning on each level.** The first 4 of the 50 test tasks of each level, in order, with the weights of training seed 1. Each panel is the 72 × 72 frame the model sees, with the goal cell outlined and a faint trail of where the agent (on L3, the block) has been; the frame turns green once the goal is reached. This is CleanJepa's evaluation replayed on the GPU the results were made on, and every task ends as it does in the result files. Videos of the first 8 tasks of each level: [L0](/media/small-jepa-video-l0.mp4), [L1](/media/small-jepa-video-l1.mp4), [L2](/media/small-jepa-video-l2.mp4), [L3](/media/small-jepa-video-l3.mp4), [L4](/media/small-jepa-video-l4.mp4), [L5](/media/small-jepa-video-l5.mp4).
 
 ## Which settings matter
 
@@ -78,7 +82,7 @@ The numbers above use 30 epochs, a predictor with 1,024 hidden units and a SIGRe
 
 [![Chart: three panels, one per setting, with the mean success on each level for the default and for the other value. Epochs: 30 against 10 gives +3.9 points on the six-level mean and +24.0 on L3 push. SIGReg weight: 0.025 against 0.00791 gives −1.0 on the six-level mean. Predictor width: 1,024 against 512 units gives +3.3 and +15.3 on L3 push](/media/small-jepa-settings.png)](/media/small-jepa-settings.png)
 
-**Figure 5. One setting changed at a time.** Filled dot: the default. Open dot: the other value. The number on the right is the default minus the other value, in points. Each dot is the mean of three seeds, and the runs in one panel were all made on the GPU named under its title.
+**Figure 6. One setting changed at a time.** Filled dot: the default. Open dot: the other value. The number on the right is the default minus the other value, in points. Each dot is the mean of three seeds, and the runs in one panel were all made on the GPU named under its title.
 
 ### Epochs and the SIGReg weight
 
