@@ -1,6 +1,6 @@
 ---
 title: "Small JEPA: A 4M-Parameter World Model"
-excerpt: "I trained a four-layer CNN and an MLP, 4.0M parameters in all, as a world model on the six levels of Grid9. This is what it scores, how its size compares with the models Grid9 ships with, which settings move the number, and what I would not conclude from it."
+excerpt: "I trained a four-layer CNN and an MLP, 4.0M parameters in all, as a world model on the six levels of Grid9."
 date: 2026-12-07
 topic: "Machine learning"
 media: "[Chart: Grid9 planning success, mean of the six levels; Small JEPA at 74.4% beside CleanJepa's eight published rows and random moves]"
